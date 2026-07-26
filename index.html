@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryna Skakun — Computer Science Student &amp; Aspiring Product Manager</title>
+  <meta name="description"
+    content="Aryna Skakun — Computer Science student in Frankfurt am Main building digital products. Hands-on with Java, Spring Boot, REST APIs &amp; SQL, plus 8+ years of international project experience. Especially drawn to digital banking &amp; product testing." />
+  <meta name="author" content="Aryna Skakun" />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aryna Skakun — Computer Science Student &amp; Aspiring Product Manager" />
+  <meta property="og:description"
+    content="Computer Science student in Frankfurt building digital products. Hands-on with Java, Spring Boot, REST APIs &amp; SQL, plus 8+ years of international project experience. Drawn to digital banking &amp; product testing." />
+  <meta property="og:image" content="assets/aryna.jpg" />
+
+  <!-- Favicon: AS monogram -->
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='24'%20fill='%23211D1A'/%3E%3Ctext%20x='50'%20y='70'%20font-family='Georgia,serif'%20font-weight='700'%20font-size='54'%20fill='%23D4A65A'%20text-anchor='middle'%3EAS%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css?v=8" />
+</head>
+
+<body>
+  <a class="skip-link" href="#experience">Skip to content</a>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="#top" aria-label="Aryna Skakun — home">
+        <span class="nav__monogram" aria-hidden="true">AS</span>
+        <span class="nav__name">Aryna Skakun</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#experience">Experience</a>
+        <a href="#project">Project</a>
+        <a href="#skills">Skills</a>
+        <a href="#languages">Languages</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn--small btn--outline nav__cv" href="assets/Aryna-Skakun-CV.pdf" download>
+        <span class="btn__icon" aria-hidden="true">&#8595;</span> Download CV
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__eyebrow">
+            <span class="dot" aria-hidden="true"></span>
+            Aryna Skakun · Frankfurt am Main, Germany
+          </p>
+
+          <h1 class="hero__greeting" id="hero-heading">Hi, I'm Aryna.</h1>
+
+          <p class="hero__support">
+            Computer Science student interested in developing and improving digital
+            products. First hands-on skills in <strong>Java, REST APIs &amp; SQL</strong>,
+            along with several years of experience in international project work and
+            collaboration with diverse stakeholders. Especially interested in
+            <strong>digital banking &amp; product testing</strong>.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#contact">Get in touch</a>
+            <a class="btn btn--outline" href="assets/Aryna-Skakun-CV.pdf" download>
+              <span class="btn__icon" aria-hidden="true">&#8595;</span> Download CV
+            </a>
+          </div>
+
+          <p class="kicker hero__about-kicker">About me</p>
+          <div class="code-card reveal" aria-label="A little about me, as a Java class">
+            <span class="code-card__file">student.java</span>
+            <pre class="code-card__pre"><code><span class="tok-kw">public</span> <span class="tok-kw">class</span> <span class="tok-type">student</span> <span class="tok-punc">{</span>
+
+    <span class="tok-type">String</span> name <span class="tok-punc">=</span> <span class="tok-str">"Aryna"</span><span class="tok-punc">;</span>
+    <span class="tok-type">String[]</span> interests   <span class="tok-punc">=</span> <span class="tok-punc">{</span><span class="tok-str">"yoga"</span><span class="tok-punc">,</span> <span class="tok-str">"jogging"</span><span class="tok-punc">,</span> <span class="tok-str">"baking"</span><span class="tok-punc">,</span> <span class="tok-str">"travelling"</span><span class="tok-punc">}</span><span class="tok-punc">;</span>
+    <span class="tok-type">String[]</span> personality <span class="tok-punc">=</span> <span class="tok-punc">{</span><span class="tok-str">"curious"</span><span class="tok-punc">,</span> <span class="tok-str">"open-minded"</span><span class="tok-punc">,</span> <span class="tok-str">"friendly"</span><span class="tok-punc">}</span><span class="tok-punc">;</span>
+    <span class="tok-type">String[]</span> loves       <span class="tok-punc">=</span> <span class="tok-punc">{</span><span class="tok-str">"cats"</span><span class="tok-punc">,</span> <span class="tok-str">"meeting new people"</span><span class="tok-punc">}</span><span class="tok-punc">;</span>
+    <span class="tok-kw">boolean</span> alwaysLearning <span class="tok-punc">=</span> <span class="tok-bool">true</span><span class="tok-punc">;</span>
+<span class="tok-punc">}</span></code></pre>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="photo-card reveal">
+            <div class="photo-card__accent" aria-hidden="true"></div>
+            <img class="photo-card__img" src="assets/aryna.jpg" width="850" height="1170" alt="Portrait of Aryna Skakun"
+              fetchpriority="high" />
+            <div class="photo-card__badge" aria-hidden="true">
+              <span class="photo-card__badge-top">Frankfurt</span>
+              <span class="photo-card__badge-sub">open to opportunities</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section class="section section--tint" id="experience" aria-labelledby="exp-heading">
+      <div class="container">
+        <p class="kicker reveal">01 — Experience</p>
+        <h2 class="section__title reveal" id="exp-heading">Where I've made an impact</h2>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__head">
+                <div>
+                  <h3 class="timeline__role">HR PxO Werkstudent (People, Experience &amp; Operations)</h3>
+                  <p class="timeline__org">T-Systems International · Germany</p>
+                </div>
+                <span class="timeline__date">May 2023 – Jun 2025</span>
+              </div>
+              <ul class="timeline__points">
+                <li>Supported the global <strong>Talents@T-Systems</strong> programme across <strong>20+ countries, 5
+                    business units and 200+ participants</strong> — owning end-to-end programme operations and delivery.
+                </li>
+                <li>Owned project reporting: collected, validated and analysed participant data, activity metrics and
+                  <strong>KPIs</strong> across multiple concurrent initiatives.
+                </li>
+                <li>Ran data-driven improvement — designed and analysed surveys, then shipped changes that lifted
+                  programme satisfaction from <strong>4.0 to 4.5&#8202;/&#8202;5</strong> in one year.</li>
+                <li>Partnered with senior stakeholders up to <strong>CHRO / business-director level</strong> on
+                  strategic initiatives and executive reporting.</li>
+                <li>Planned and moderated online trainings, workshops and events for 20–200 participants, managing
+                  communications and follow-up.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__head">
+                <div>
+                  <h3 class="timeline__role">Student Assistant · International Office</h3>
+                  <p class="timeline__org">THM University of Applied Sciences · Germany</p>
+                </div>
+                <span class="timeline__date">Jan 2022 – Apr 2023</span>
+              </div>
+              <ul class="timeline__points">
+                <li>Managed international-mobility processes and documentation for Erasmus+ students — checking
+                  documents and issuing Learning Agreements, Letters of Acceptance and Transcripts of Records.</li>
+                <li>Maintained accurate administrative records for cross-border processes, keeping everything complete
+                  and service-oriented.</li>
+                <li>Organised online and offline information sessions for <strong>100+ students</strong> from different
+                  countries, preparing presentations and stakeholder communication.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__head">
+                <div>
+                  <h3 class="timeline__role">Web Copywriter &amp; Content Specialist</h3>
+                  <p class="timeline__org">ALFA-WEB Media Group · Remote</p>
+                </div>
+                <span class="timeline__date">Sep 2018 – Aug 2022</span>
+              </div>
+              <ul class="timeline__points">
+                <li>Ran <strong>5+ concurrent content projects</strong> in a fast-paced environment — researching,
+                  meeting deadlines and delivering client-oriented work.</li>
+                <li>Analysed keyword and SEO data to grow Google visibility for client websites, creating
+                  English-language content for US audiences.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__head">
+                <div>
+                  <h3 class="timeline__role">Volunteer Content Contributor</h3>
+                  <p class="timeline__org">WE Platform / ProWomen By · Remote</p>
+                </div>
+                <span class="timeline__date">Oct 2023 – Jan 2024</span>
+              </div>
+              <ul class="timeline__points">
+                <li>Conducted expert interviews with entrepreneurs and produced communication content supporting
+                  female-entrepreneurship initiatives.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__head">
+                <div>
+                  <h3 class="timeline__role">Volunteer</h3>
+                  <p class="timeline__org">National Olympic Committee of the Republic of Belarus</p>
+                </div>
+                <span class="timeline__date">May 2018 – Sep 2019</span>
+              </div>
+              <ul class="timeline__points">
+                <li>Led teams in doping control and accommodation at the <strong>FIBA U17 Women's Basketball World
+                    Championship 2018</strong> and the <strong>Biathlon European Championship 2019</strong>.</li>
+                <li>Served as interpreter and attaché for international referee teams at the <strong>2nd European Games
+                    Minsk 2019</strong> and <strong>The Match: Europe vs USA 2019</strong>.</li>
+              </ul>
+              <ul class="tag-row" aria-label="Highlights">
+                <li class="tag">Team lead</li>
+                <li class="tag">Interpreter · attaché</li>
+                <li class="tag">International events</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECT ===================== -->
+    <section class="section" id="project" aria-labelledby="project-heading">
+      <div class="container">
+        <p class="kicker reveal">02 — Project</p>
+        <h2 class="section__title reveal" id="project-heading">Building to learn</h2>
+
+        <div class="project__grid">
+          <article class="project-card reveal">
+            <div class="project-card__head">
+              <span class="project-card__icon" aria-hidden="true">&#128179;</span>
+              <div>
+                <h3 class="project-card__title">Digital Banking Backend</h3>
+                <p class="project-card__meta">Personal project · Java · Spring Boot · REST API</p>
+              </div>
+            </div>
+            <p class="project-card__lead">
+              A banking-backend prototype for managing customers, cards and transactions —
+              my hands-on way into building real digital-banking software.
+            </p>
+            <ul class="timeline__points">
+              <li>Designed and implemented <strong>REST endpoints</strong> for core banking entities — customers, cards
+                and transactions.</li>
+              <li>Handled <strong>JSON request processing</strong> and input validation for typical banking flows.</li>
+              <li>Wrote initial <strong>test scenarios</strong> covering common banking processes.</li>
+              <li><em>Next up:</em> adding a <strong>SQL database</strong> layer for persistence.</li>
+            </ul>
+            <ul class="tag-row" aria-label="Tech stack">
+              <li class="tag">Java</li>
+              <li class="tag">Spring Boot</li>
+              <li class="tag">REST API</li>
+              <li class="tag">JSON</li>
+              <li class="tag">SQL (planned)</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__head">
+              <span class="project-card__icon" aria-hidden="true">&#128187;</span>
+              <div>
+                <h3 class="project-card__title">This Website</h3>
+                <p class="project-card__meta">Personal project · HTML · CSS · JavaScript</p>
+              </div>
+            </div>
+            <p class="project-card__lead">
+              The portfolio you're looking at — designed and built end-to-end using
+              <strong>AI workflows</strong>, pair-building with <strong>Claude</strong> from
+              a blank page to the finished site.
+            </p>
+            <ul class="timeline__points">
+              <li>Fully implemented with <strong>AI-assisted workflows</strong>, iterating together with
+                <strong>Claude</strong> from layout and copy to the final polish.
+              </li>
+              <li>Vanilla <strong>HTML, CSS &amp; JavaScript</strong> — no framework and no build step, just clean,
+                readable code.</li>
+              <li>Fully <strong>responsive and accessible</strong>, with scroll animations and a self-describing Java
+                code card.</li>
+              <li><em>Next up:</em> adding a contact form and more project write-ups.</li>
+            </ul>
+            <ul class="tag-row" aria-label="Tech stack">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">AI workflows</li>
+              <li class="tag">Claude</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section section--tint" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <p class="kicker reveal">03 — Skills</p>
+        <h2 class="section__title reveal" id="skills-heading">What I bring</h2>
+
+        <div class="skills__grid">
+          <article class="skill-card skill-card--feature reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__icon" aria-hidden="true">&#9678;</span>
+              <h3>Product &amp; Project Management</h3>
+            </div>
+            <ul class="chip-list">
+              <li>Product mindset</li>
+              <li>Programme coordination</li>
+              <li>Stakeholder management</li>
+              <li>KPI &amp; reporting</li>
+              <li>Process improvement</li>
+              <li>Cross-functional coordination</li>
+              <li>Roadmapping &amp; follow-up</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__icon" aria-hidden="true">&#9671;</span>
+              <h3>Technical &amp; Data</h3>
+            </div>
+            <ul class="chip-list">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>REST APIs</li>
+              <li>SQL &amp; databases</li>
+              <li>JSON</li>
+              <li>Excel (advanced)</li>
+            </ul>
+            <p class="skill-card__note">Studying B.Sc. Computer Science (Informatik) — building backends and curious how
+              data makes better products.</p>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__icon" aria-hidden="true">&#9636;</span>
+              <h3>Analysis &amp; Insight</h3>
+            </div>
+            <ul class="chip-list">
+              <li>Data analysis</li>
+              <li>KPI tracking</li>
+              <li>Survey design &amp; analysis</li>
+              <li>Keyword &amp; SEO research</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LANGUAGES ===================== -->
+    <section class="section" id="languages" aria-labelledby="lang-heading">
+      <div class="container">
+        <p class="kicker reveal">04 — Languages</p>
+        <h2 class="section__title reveal" id="lang-heading">Six languages, one team</h2>
+        <p class="section__lead reveal">Comfortable collaborating across borders — in code reviews and stand-ups alike.
+        </p>
+
+        <ul class="lang-list">
+          <li class="lang reveal">
+            <div class="lang__head"><span class="lang__name">Russian</span><span class="lang__level">Native</span></div>
+            <div class="lang__bar"><span class="lang__fill" data-level="100"></span></div>
+          </li>
+          <li class="lang reveal">
+            <div class="lang__head"><span class="lang__name">Belarusian</span><span class="lang__level">Native</span>
+            </div>
+            <div class="lang__bar"><span class="lang__fill" data-level="100"></span></div>
+          </li>
+          <li class="lang reveal">
+            <div class="lang__head"><span class="lang__name">English</span><span class="lang__level">C1 ·
+                Advanced</span></div>
+            <div class="lang__bar"><span class="lang__fill" data-level="90"></span></div>
+          </li>
+          <li class="lang reveal">
+            <div class="lang__head"><span class="lang__name">German</span><span class="lang__level">C1 · Advanced</span>
+            </div>
+            <div class="lang__bar"><span class="lang__fill" data-level="90"></span></div>
+          </li>
+          <li class="lang reveal">
+            <div class="lang__head"><span class="lang__name">Polish</span><span class="lang__level">B2 ·
+                Upper-intermediate</span></div>
+            <div class="lang__bar"><span class="lang__fill" data-level="72"></span></div>
+          </li>
+          <li class="lang reveal">
+            <div class="lang__head"><span class="lang__name">Japanese</span><span class="lang__level">A1 ·
+                Beginner</span></div>
+            <div class="lang__bar"><span class="lang__fill" data-level="24"></span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="section section--tint" id="education" aria-labelledby="edu-heading">
+      <div class="container">
+        <p class="kicker reveal">05 — Education</p>
+        <h2 class="section__title reveal" id="edu-heading">Education</h2>
+
+        <div class="edu__grid">
+          <article class="edu-card edu-card--current reveal">
+            <span class="edu-card__year">2025 – present</span>
+            <h3 class="edu-card__degree">B.Sc. Computer Science (Informatik)</h3>
+            <p class="edu-card__school">Frankfurt University of Applied Sciences</p>
+          </article>
+          <article class="edu-card reveal">
+            <span class="edu-card__year">2021 – 2025</span>
+            <h3 class="edu-card__degree">M.A. Intercultural Communication &amp; Business</h3>
+            <p class="edu-card__school">Justus Liebig University Giessen</p>
+          </article>
+          <article class="edu-card reveal">
+            <span class="edu-card__year">2017 – 2021</span>
+            <h3 class="edu-card__degree">B.A. International Relations</h3>
+            <p class="edu-card__school">Belarusian State University</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact__inner">
+        <div class="contact__intro reveal">
+          <p class="kicker kicker--light">06 — Contact</p>
+          <h2 class="section__title section__title--light" id="contact-heading">Let's build something together.</h2>
+        </div>
+
+        <div class="contact__cards reveal">
+          <a class="contact-card" href="mailto:arinaskakun@gmail.com">
+            <span class="contact-card__label">Email</span>
+            <span class="contact-card__value">arinaskakun@gmail.com</span>
+          </a>
+          <a class="contact-card" href="assets/Aryna-Skakun-CV.pdf" download>
+            <span class="contact-card__label">CV</span>
+            <span class="contact-card__value">Download PDF &#8595;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__monogram" aria-hidden="true">AS</span>
+      <p class="footer__name">Aryna Skakun · Frankfurt am Main</p>
+    </div>
+  </footer>
+
+  <script src="script.js?v=8" defer></script>
+</body>
+
+</html>
